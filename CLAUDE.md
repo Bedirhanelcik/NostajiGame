@@ -43,6 +43,7 @@ Unity kurulunca testler ayrıca `Unity.exe -batchmode -runTests -testPlatform Ed
 - Kaçış: satırlar arasında oyuncu en fazla 1 şerit kayabilir varsayılır. Üretici, her satırda bir önceki satırdan ulaşılabilir ve geçilebilir bir şerit bırakır. Engel türleri: alçak (zıpla), yüksek (kay), blok (şerit değiştir). Çarpma sonrası 6 saniye içindeki ikinci çarpma yakalanma demektir. Pençeler yalnızca 50-65 sn arasında, 1,2 saniye önceden işaretlenerek iner.
 
 ## Durum ve kalan işler
+Ayrıntılı devam listesi: `SIRADAKI_ISLER.md` (kullanıcı "sıradaki işlemler dosyasından devam et" dediğinde buradan devam et).
 - [x] Git, .gitignore, klasör yapısı
 - [x] Logic çekirdeği ve 75 EditMode testi (çevrimdışı çalıştırıcıyla geçiyor)
 - [ ] **Unity kurulumu** (internet bekleniyor): Unity Hub, Unity 6 LTS ve Windows Build Support. Lisans girişini kullanıcı yapar.
